@@ -1,5 +1,7 @@
 ---
-# Desafios-HackaTruck-MakerSpace
+# **DESAFIOS - HACKATRUCK MAKERSPACE**
+
+
 
 > Desafios desenvolvidos no HackaTruck MakerSpace UFPA 2026 - Programação Swift <br>
 > O HackaTruck MakerSpace é um Projeto em contexto de hackathon com foco em inovação.
@@ -199,3 +201,18 @@ Arduino · Raspberry Pi · NodeMCU · Sensores (GPS, umidade, cardíaco, BMP)
 <br>
 
 <table align="center"> <tr> <td>01</td><td>02</td><td>03</td><td>04</td><td>05</td><td>06</td><td>07</td><td>08</td><td>09</td><td>10</td> </tr> <tr> <td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>✅</td> </tr> </table> <br> <table align="center"> <tr> <td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td> </tr> <tr> <td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>✅</td> </tr> </table> </td> </tr> </table>
+<!-- REPOS -->
+---
+
+## Repositórios
+
+| Tema | Repositório | O que é |
+|---|---|---|
+| Site | [linkstree](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfólio · OEFCI, ISS, KUBRIK |
+| Posts do LinkedIn | [math-physics-code-plots](https://github.com/Prof-Machado/math-physics-code-plots) | Códigos curtos + gráfico · ter/qui |
+| Posts do LinkedIn | [math-physics-js-animations](https://github.com/Prof-Machado/math-physics-js-animations) | Animações HTML/CSS/JS · sáb |
+| Posts do LinkedIn | [physics-chemeng-simulations-tables](https://github.com/Prof-Machado/physics-chemeng-simulations-tables) | Simulações + tabela · dom |
+| Física e matemática computacional | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Métodos numéricos em Octave · UFPA |
+| Física e matemática computacional | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Funções em Wolfram Mathematica |
+| HackaTruck MakerSpace | **Desafios-HackaTruck-MakerSpace** (este) | Aulas e desafios Swift |
+| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | App de saúde · Swift, IA, IoT |
