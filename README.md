@@ -1,4 +1,3 @@
----
 # **DESAFIOS - HACKATRUCK MAKERSPACE**
 
 
@@ -74,7 +73,7 @@
 <div align="center">
 
 <!-- PROJETO -->
-<img src="https://img.shields.io/badge/HACKA.NUTRI-Smart%20Nutrition-0A66C2?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/HackaTruck-MakerSpace%20UFPA-0A66C2?style=for-the-badge&logo=github" />
 
 <br>
 
@@ -99,10 +98,10 @@
 <br>
 
 <!-- GITHUB -->
-<img src="https://img.shields.io/github/stars/Prof-Machado/Hacka.Nutri?style=for-the-badge" />
-<img src="https://img.shields.io/github/forks/Prof-Machado/Hacka.Nutri?style=for-the-badge" />
-<img src="https://img.shields.io/github/issues/Prof-Machado/Hacka.Nutri?style=for-the-badge" />
-<img src="https://img.shields.io/github/last-commit/Prof-Machado/Hacka.Nutri?style=for-the-badge" />
+<img src="https://img.shields.io/github/stars/Prof-Machado/Desafios-HackaTruck-MakerSpace?style=for-the-badge" />
+<img src="https://img.shields.io/github/forks/Prof-Machado/Desafios-HackaTruck-MakerSpace?style=for-the-badge" />
+<img src="https://img.shields.io/github/issues/Prof-Machado/Desafios-HackaTruck-MakerSpace?style=for-the-badge" />
+<img src="https://img.shields.io/github/last-commit/Prof-Machado/Desafios-HackaTruck-MakerSpace?style=for-the-badge" />
 
 </div>
 
@@ -147,7 +146,7 @@
 <hr>
 <hr>
 
-```Python
+```swift
 //
 //  desafio00App.swift
 //  desafio00
@@ -201,6 +200,19 @@ Arduino · Raspberry Pi · NodeMCU · Sensores (GPS, umidade, cardíaco, BMP)
 <br>
 
 <table align="center"> <tr> <td>01</td><td>02</td><td>03</td><td>04</td><td>05</td><td>06</td><td>07</td><td>08</td><td>09</td><td>10</td> </tr> <tr> <td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>✅</td> </tr> </table> <br> <table align="center"> <tr> <td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td> </tr> <tr> <td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>⬜</td><td>✅</td><td>✅</td> </tr> </table> </td> </tr> </table>
+
+<br>
+
+## Estrutura
+
+| Pasta | Conteúdo |
+|---|---|
+| [`AULAS/`](AULAS/) | Material das 16 aulas e extras (APIs, palestra e sensor de gás IoT) |
+| [`CODIGOS/`](CODIGOS/) | Projetos Xcode dos desafios em Swift/SwiftUI |
+| [`assets/`](assets/) | Imagens do README |
+
+Para abrir um desafio: abra a pasta `.xcodeproj` correspondente no Xcode e execute no simulador.
+
 <!-- REPOS -->
 ---
 
